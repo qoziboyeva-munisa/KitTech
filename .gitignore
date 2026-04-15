@@ -46,3 +46,4 @@ app.*.map.json
 
 # Scripts with secrets (run locally only)
 scripts/
+content/

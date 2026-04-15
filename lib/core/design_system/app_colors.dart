@@ -30,4 +30,24 @@ class AppColors {
   final Color softBlue = Color(0xff8EC6FF);
   final Color cardBg = Color(0xff1A1F25); 
   final Color transparent = Colors.transparent;
+  
+  // KID-FRIENDLY COLORS
+  final Color lightPink = Color(0xFFFFE5F1);
+  final Color lightBlue = Color(0xFFE5F3FF);
+  final Color lightYellow = Color(0xFFFFF4E5);
+  final Color lightGreen = Color(0xFFE5FFE5);
+  final Color lightPurple = Color(0xFFF0E5FF);
+  final Color softOrange = Color(0xFFFFE5CC);
+  final Color softCyan = Color(0xFFE5FFFF);
+
+  // LESSON DETAIL (always dark)
+  final Color lessonDetailBg = Color(0xFF0D0F1E);
+  final Color lessonDetailCard = Color(0xFF1A1D2E);
+
+  // ACCENT
+  final Color purpleAccent = Color(0xFF7B61FF);
+  final Color heroStart = Color(0xFF1A50C8);
+  final Color heroEnd = Color(0xFF6B21C8);
+  final Color easyBadge = Color(0xFF22c55e);
+  final Color popularBadge = Color(0xFF2B7FFF);
 }

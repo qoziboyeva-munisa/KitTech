@@ -1,0 +1,3 @@
+UZ: Qaychi
+RU: Ножницы
+EN: Scissors

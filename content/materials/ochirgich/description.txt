@@ -1,0 +1,3 @@
+UZ: Xatoni o‘chirish uchun.
+RU: Стирает ошибки.
+EN: Used to erase mistakes.

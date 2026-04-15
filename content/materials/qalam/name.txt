@@ -1,0 +1,3 @@
+UZ: Qalam
+RU: Карандаш
+EN: Pencil

@@ -56,6 +56,20 @@ dependencies:
   # liveness_cam: ^0.0.4
   easy_localization: ^3.0.8
   flutter_launcher_icons: ^0.14.4
+  sqflite: ^2.3.3+2
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  video_player: ^2.9.2
+  image_picker: ^1.0.7
+  supabase_flutter: ^2.8.4
+  supabase: ^2.8.4
+  connectivity_plus: ^6.1.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
 
 dev_dependencies:
   flutter_test:
@@ -84,6 +98,15 @@ flutter:
     - assets/images/
     - assets/fonts/
     - assets/translations/
+    - content/materials/flomaster/
+    - content/materials/lineyka/
+    - content/materials/ochirgich/
+    - content/materials/qalam/
+    - content/materials/qaychi/
+    - content/materials/qogoz/
+    - content/materials/rangli_qogoz/
+    - content/materials/yelim/
+    - content/steps/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

@@ -1,0 +1,3 @@
+UZ: Lineyka
+RU: Линейка
+EN: Ruler

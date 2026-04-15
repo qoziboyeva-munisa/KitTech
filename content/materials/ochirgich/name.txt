@@ -1,0 +1,3 @@
+UZ: O‘chirgich
+RU: Ластик
+EN: Eraser

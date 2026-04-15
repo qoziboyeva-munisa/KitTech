@@ -1,0 +1,3 @@
+UZ: Flomaster
+RU: Фломастер
+EN: Marker
